@@ -14,7 +14,7 @@ options = HandLandmarkerOptions(
 
 with HandLandmarker.create_from_options(options) as landmarker:
     print("Wczytywanie zdjęcia...")
-    image = mp.Image.create_from_file("photo.jpg")
+    image = mp.Image.create_from_file("Zdjecia/photo.jpg")
     print("Rozmiar:", image.width, "x", image.height)
 
     result = landmarker.detect(image)

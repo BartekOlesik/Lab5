@@ -10,7 +10,7 @@ picam2.start()
 print("Przygotowanie kamery...")
 sleep(3)
 
-picam2.capture_file("zdjecie.jpg")
+picam2.capture_file("Zdjecia/zdjecie.jpg")
 print("Zdjęcie zapisane jako: zdjecie.jpg")
 
 sleep(2)

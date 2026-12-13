@@ -9,7 +9,7 @@ picam2.configure(config)
 picam2.start_preview(Preview.QTGL)
 encoder = H264Encoder(bitrate=10_000_000)
 
-picam2.start_recording(encoder, "film.h264")
+picam2.start_recording(encoder, "Kamera/film.h264")
 sleep(10)
 picam2.stop_recording()
 picam2.stop_preview()

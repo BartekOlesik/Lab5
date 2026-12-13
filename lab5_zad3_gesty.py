@@ -175,7 +175,7 @@ def zapisz_podglad(plik, hand, komentarz):
 
 
 def main():
-    pliki = sys.argv[1:] or ["photo.jpg"]
+    pliki = sys.argv[1:] or ["Zdjecia/photo.jpg"]
 
     options = HandLandmarkerOptions(
         base_options=BaseOptions(model_asset_path=MODEL_PATH),
